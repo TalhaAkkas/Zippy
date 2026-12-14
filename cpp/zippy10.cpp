@@ -180,7 +180,8 @@ static uint64_t get_varint(const std::vector<uint8_t>& b, size_t& pos) {
     uint64_t v = 0; int sh = 0;
     while (true) {
         if (pos >= b.size() || sh > 63) throw std::runtime_error("bad varint");
-        uint8_t x = b[pos++]; v |= (uint64_t)(x & 0x7F) << sh; sh += 7; if (!(x & 0x80)) return v;
+        uint8_t x = b[pos++]; if (sh == 63 && (x & 0x7E)) throw std::runtime_error("bad varint");   // value >= 2^64
+        v |= (uint64_t)(x & 0x7F) << sh; sh += 7; if (!(x & 0x80)) return v;
     }
 }
 
@@ -232,19 +233,20 @@ int pick_stride(const std::vector<uint8_t>& data) {
     return bs;
 }
 
-std::vector<uint8_t> decompress(const std::vector<uint8_t>& buf) {
+std::vector<uint8_t> decompress(const std::vector<uint8_t>& buf, uint64_t max_out = ~0ULL) {   // max_out: caller's output limit
     if (buf.size() < 6 || memcmp(buf.data(), "ZP10", 4)) throw std::runtime_error("bad magic");
     int kind = buf[4]; size_t pos = 5;
     if (!(kind == 0 || kind == 1 || kind == 2 || kind == 3 || kind == 5)) throw std::runtime_error("bad kind");
     uint64_t n = get_varint(buf, pos);
+    if (n > max_out) throw std::runtime_error("output limit exceeded");
     if (kind == 0) {
         if (buf.size() - pos < n) throw std::runtime_error("truncated");
         return std::vector<uint8_t>(buf.begin() + pos, buf.begin() + pos + n);
     }
     uint64_t B = get_varint(buf, pos);
-    if (B > (1ULL << 31)) throw std::runtime_error("bad B");
+    if (B > (1ULL << 31) || B > (n ? n - 1 : 0)) throw std::runtime_error("bad B");   // n bytes need at most n - 1 binary rules
     Decoder d(buf.data(), buf.size(), pos); Model m(B);
-    std::vector<uint8_t> out; out.reserve(n);
+    std::vector<uint8_t> out; out.reserve(std::min<uint64_t>(n, 1ULL << 26));   // n comes from the file: do not trust it for allocation
     size_t nsym = 257 + B;
     std::vector<uint64_t> off(nsym, 0), len(nsym, 0);    // branch k: bytes out[off, off+len)
     std::vector<std::pair<uint64_t, bool>> st;             // open definitions: (start offset, left child seen)
@@ -252,13 +254,14 @@ std::vector<uint8_t> decompress(const std::vector<uint8_t>& buf) {
     size_t k = 257;
     while (out.size() < n) {
         size_t t = m.get(d);
+        if (d.pos > d.n) throw std::runtime_error("stream ends early");   // a valid stream never reads past its end
         if (t == 0) {
             if (k >= nsym) throw std::runtime_error("more NEW tokens than B");
             m.add(k, Model::INC); st.push_back({out.size(), false}); stk.push_back((uint32_t)k); k++; continue;
         }
         if (t <= 256) out.push_back((uint8_t)(t - 1));
         else {
-            if (t >= k) throw std::runtime_error("reference to an undefined branch");
+            if (t >= k || len[t] == 0) throw std::runtime_error("reference to an undefined branch");   // len 0 = definition still open
             size_t o = off[t], l = len[t], cur = out.size();
             if (cur + l > n) throw std::runtime_error("output too long");
             out.resize(cur + l); memcpy(out.data() + cur, out.data() + o, l);
@@ -288,12 +291,12 @@ static void writef(const char* p, const std::vector<uint8_t>& v) {
 
 #ifndef ZIPPY_NO_MAIN
 int main(int argc, char** argv) {
-    if (argc < 4) { fprintf(stderr, "usage: zippy10 c [-m MC] [-s STRIDE|auto|sample] [-q] in out | zippy10 d in out\n"); return 2; }
-    std::string mode = argv[1]; int mc = 0; std::string sopt = "auto"; bool quiet = false;
+    if (argc < 4) { fprintf(stderr, "usage: zippy10 c [-m MC] [-s STRIDE|auto|sample] [-q] in out | zippy10 d [-l MAX_OUTPUT_BYTES] in out\n"); return 2; }
+    std::string mode = argv[1]; int mc = 0; std::string sopt = "auto"; bool quiet = false; uint64_t lim = ~0ULL;
     int a = 2;
     for (; a < argc - 2; a++) {
         std::string o = argv[a];
-        if (o == "-m") mc = atoi(argv[++a]); else if (o == "-s") sopt = argv[++a]; else if (o == "-q") quiet = true;
+        if (o == "-m") mc = atoi(argv[++a]); else if (o == "-s") sopt = argv[++a]; else if (o == "-q") quiet = true; else if (o == "-l") lim = strtoull(argv[++a], nullptr, 10);
     }
     const char* in = argv[argc - 2]; const char* outp = argv[argc - 1];
     auto t0 = std::chrono::steady_clock::now();
@@ -307,7 +310,7 @@ int main(int argc, char** argv) {
             else stride = atoi(sopt.c_str());
             res = compress_fixed(data, mc, stride);
             if (!quiet) fprintf(stderr, "%s: %zu -> %zu (%.4f) stride %d\n", in, data.size(), res.size(), data.empty() ? 0.0 : (double)res.size() / data.size(), stride);
-        } else if (mode == "d") res = decompress(data);
+        } else if (mode == "d") res = decompress(data, lim);
         else { fprintf(stderr, "unknown mode\n"); return 2; }
         writef(outp, res);
     } catch (std::exception& e) { fprintf(stderr, "error: %s\n", e.what()); return 1; }

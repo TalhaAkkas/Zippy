@@ -72,8 +72,14 @@ repeat until orig_len bytes are out:
         pop top; expand(top.k) = expand(top.left) + expand(t); t = top.k     # definition complete
 ```
 
-A decoder must reject: a bad magic or kind, an ID that is not defined yet, more than B NEW tokens, and a
-stream that ends with open definitions or does not produce exactly `orig_len` bytes.
+A decoder must reject: a file shorter than 6 bytes, a bad magic or kind, a varint longer than 10 bytes or
+with a value of 2^64 or more, a stored file with fewer than `orig_len` bytes after the header, an ID whose
+definition is not complete yet (this includes a branch whose NEW is still open), more than B NEW tokens, output
+longer than `orig_len`, and a stream that still has open definitions when `orig_len` bytes are out. Bytes left
+after the last token are ignored. A stream that needs a byte beyond the end of the file is rejected (the
+encoder's 8-byte flush means a valid stream never does). B must satisfy B <= max(orig_len - 1, 0): orig_len
+bytes leave room for at most orig_len - 1 binary rules, and every rule's expansion is part of the output. Decoding ends after at most `orig_len + B` tokens, because every token except
+NEW outputs at least one byte.
 
 ## 3. Entropy coding
 
@@ -88,8 +94,9 @@ Whenever the total passes `2^24` (checked after every single addition), replace 
 **Range coder.** 64-bit `low`, `range` starts at `2^64 - 1`. To code (cum, freq, total):
 `r = range / total` (integer), `low += r * cum`, `range = r * freq`; while `range < 2^56`: shift out the top
 byte of `low` (with carry propagation, as in LZMA) and `range <<= 8`. At the end 9 bytes are shifted out;
-the very first output byte is always 0 and is dropped. The decoder reads 8 bytes to start and treats bytes
-past the end of the file as 0.
+the very first output byte is always 0 and is dropped. The decoder reads 8 bytes to start (a valid file always has them). To decode: `r = range / total`, `v = min(code / r, total - 1)`, the token is the
+index t with cum(t) <= v < cum(t) + f(t), then `code -= r * cum(t)`, `range = r * f(t)` and the same
+renormalisation, shifting the next byte into `code`.
 
 ## 4. Delta filter
 
@@ -138,3 +145,9 @@ v1.0 is still behind gzip on `mozilla` (0.476 vs 0.460) and `samba` (0.669 vs 0.
 - Small files pay about 9 bytes for the range coder flush.
 - The model description in section 3 must be followed exactly; encoder and decoder that differ in one
   addition produce different streams.
+- Implementation limits (allowed, not part of the format): a decoder may reject files whose `orig_len` or B
+  exceeds what it supports. The reference C++ decoder rejects B > 2^31 and never reserves more than 64 MiB of
+  output ahead of the decoded data, so a forged `orig_len` cannot exhaust memory. Both reference decoders
+  accept a caller output limit (`decompress(buf, max_out)`, C++ CLI `zippy10 d -l BYTES`) and reject a file
+  whose `orig_len` exceeds it before decoding. The paper's Appendix A
+  restates these rules in normative form.

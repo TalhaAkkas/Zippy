@@ -4,6 +4,13 @@
 //  B  separate dictionary + sequence, adaptive arithmetic, full alphabet from the start (static size)
 //  C  separate dictionary + sequence, adaptive arithmetic, alphabet grows as rules are defined
 //  D  inline definitions (NEW l r), one growing model = Zippy v1.0 body
+//  E  separate dictionary in first-use order (rules renumbered by completion order in a left-to-right
+//     traversal of the start sequence, so children precede parents), separate models, growing alphabet
+//  F  as E, but dictionary and sequence share one model (the strongest separate-dictionary layout we tried)
+//  G  inline token stream (as D) written with fixed-width codes, no entropy coding
+// Dictionary rules in A-C are written in creation (Re-Pair) order. In B, C, E, F the sequence model starts with
+// frequency 1 for every terminal and every rule; the dictionary model starts like Zippy's (terminals 1, rules 0
+// until defined, when growing). Headers: varints R and N (A: 16 bytes).
 // usage: ablate MC STRIDE file
 #define ZIPPY_NO_MAIN
 #include "zippy10.cpp"
@@ -36,5 +43,35 @@ int main(int argc, char** argv) {
     };
     size_t B = run(false), C = run(true);
     size_t D = encode_body(rules, seq).size();
-    printf("%s\t%zu\t%d\t%d\t%zu\t%zu\t%zu\t%zu\t%zu\t%zu\t%.2f\n", argv[3], data.size(), mc, stride, R, N, A, B, C, D, tb);
+    // first-use (post-order) renumbering and the inline token count
+    std::vector<int32_t> pid(R, -1); size_t T = 0; int32_t nxt = 0;
+    {   std::vector<std::pair<int32_t,bool>> st;
+        for (int32_t s0 : seq) {
+            st.push_back({s0, false});
+            while (!st.empty()) {
+                auto [s, done] = st.back(); st.pop_back();
+                if (s < 256) { T++; continue; }
+                if (done) { pid[s - 256] = nxt++; continue; }
+                if (pid[s - 256] >= 0) { T++; continue; }
+                T++;   // NEW token
+                pid[s - 256] = -2;   // open
+                st.push_back({s, true}); st.push_back({rules[s - 256].second, false}); st.push_back({rules[s - 256].first, false});
+            }
+        }
+    }
+    auto map = [&](int32_t s) { return s < 256 ? s : 256 + pid[s - 256]; };
+    std::vector<std::pair<int32_t,int32_t>> rr(R);
+    for (size_t k = 0; k < R; k++) if (pid[k] >= 0) rr[pid[k]] = {map(rules[k].first), map(rules[k].second)};
+    auto runE = [&](bool shared) {
+        Encoder e; std::vector<uint8_t> hdr; put_varint(hdr, R); put_varint(hdr, N);
+        Model mr(R), ms(R); Model& md = mr; Model& mq = shared ? mr : ms;
+        for (size_t k = 0; k < R; k++) { md.put(e, rr[k].first + 1); md.put(e, rr[k].second + 1); md.add(257 + k, Model::INC); }
+        if (!shared) { for (size_t k = 257; k < 257 + R; k++) ms.f[k] = 1; ms.rebuild(); }
+        for (int32_t s : seq) mq.put(e, map(s) + 1);
+        return hdr.size() + e.finish().size();
+    };
+    size_t E = runE(false), F = runE(true);
+    int wt = 1; while ((1ULL << wt) < 257 + R) wt++;
+    size_t G = 16 + (T * wt + 7) / 8;
+    printf("%s\t%zu\t%d\t%d\t%zu\t%zu\t%zu\t%zu\t%zu\t%zu\t%.2f\t%zu\t%zu\t%zu\n", argv[3], data.size(), mc, stride, R, N, A, B, C, D, tb, E, F, G);
 }

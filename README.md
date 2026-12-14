@@ -8,7 +8,7 @@ chosen automatically for numeric data.
 This repository holds the reference implementations, format specifications, benchmark scripts and raw results
 for the paper:
 
-> M. T. Büyükakkaşlar, "Zippy: A Compact Re-Pair Grammar Format with Index-Free Random Access,"
+> M. T. Büyükakkaşlar, "Zippy: A Compact Re-Pair Grammar Format with Random Access and No Stored Index,"
 > submitted to *IEEE Access*, 2026.
 
 ## Versions
@@ -44,6 +44,7 @@ python3 zippy_cli.py d input.zpy restored.txt
 cd cpp
 make            # builds zippy10, zippy12, ablate
 make test       # checks C++ == Python on test inputs
+python3 fuzz_cpp10.py 20000   # mutation fuzzing: both v1.0 decoders must agree, never crash or hang
 ./zippy10 c -m 2 -s sample input.txt input.zp10   # paper's default v1.0 preset
 ./zippy10 d input.zp10 restored.txt
 ./zippy12 c -v 12 input.txt input.zp12

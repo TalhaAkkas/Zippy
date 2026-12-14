@@ -110,17 +110,31 @@ def compress(data, min_count=None, delta="auto", builder="repair"):
     out.append(1 + delta); zippy.put_varint(out, len(data))
     return bytes(out + best)
 
-def decompress(buf):
-    assert buf[:4] == MAGIC
-    kind = buf[4]; n, pos = zippy.get_varint(buf, 5)
-    assert kind in (0, 1, 2, 3, 5), "bad kind"
-    if kind == 0: return bytes(buf[pos:pos + n])
-    B, pos = zippy.get_varint(buf, pos)
+def _varint(buf, pos):                       # LEB128, at most 10 bytes, value < 2^64 (as in the C++ decoder)
+    v = shift = 0
+    while True:
+        if pos >= len(buf) or shift > 63: raise ValueError("bad varint")
+        b = buf[pos]; pos += 1; v |= (b & 0x7F) << shift; shift += 7
+        if not b & 0x80:
+            if v >> 64: raise ValueError("bad varint")
+            return v, pos
+
+def decompress(buf, max_out=None):          # max_out: caller's output limit (reject longer files)
+    if len(buf) < 6 or buf[:4] != MAGIC: raise ValueError("bad magic")
+    kind = buf[4]; n, pos = _varint(buf, 5)
+    if max_out is not None and n > max_out: raise ValueError("output limit exceeded")
+    if kind not in (0, 1, 2, 3, 5): raise ValueError("bad kind")
+    if kind == 0:
+        if len(buf) - pos < n: raise ValueError("truncated")
+        return bytes(buf[pos:pos + n])
+    B, pos = _varint(buf, pos)
+    if B > 1 << 31 or B > max(n - 1, 0): raise ValueError("bad B")   # n bytes need at most n - 1 binary rules
     dec = entropy.Decoder(buf, pos); m = GrowModel(B); k = 257
     ex = [None] + [bytes([i]) for i in range(256)] + [None] * B
     out = bytearray(); stack = []
     while len(out) < n:
         t = m.get(dec)
+        if dec.pos > len(buf): raise ValueError("stream ends early")   # a valid stream never reads past its end
         if t == 0:
             assert k < 257 + B, "more NEW tokens than B"
             m._add(k, m.INC); stack.append([k, None]); k += 1; continue
@@ -130,6 +144,7 @@ def decompress(buf):
             fr = stack[-1]
             if fr[1] is None: fr[1] = t; break
             stack.pop(); ex[fr[0]] = ex[fr[1]] + ex[t]; t = fr[0]
+            if len(ex[t]) > n - len(out): raise ValueError("output too long")   # every rule's expansion is part of the output
     assert len(out) == n and not stack
     out = bytes(out)
     return _undelta(out, kind - 1) if kind > 1 else out

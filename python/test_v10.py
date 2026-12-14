@@ -20,7 +20,9 @@ assert rt(rnd)[4] == 0 and len(rt(rnd)) == len(rnd) + 7                     # in
 assert z.stride_of(rt(ramp16)) == 2 and len(rt(ramp16)) < len(rt(ramp16, delta=0)) / 4   # 16-bit ramp picks stride 2
 assert len(rt(b"a" * 1000)) < 40
 assert z.stride_of(rt(cases[8])) == 0                                        # text: filter stays off
-for bad in (b"XXXX\x01\x05", b"ZP10\x04\x05abc"):
+bads = (b"XXXX\x01\x05", b"ZP10\x04\x05abc", b"ZP10\x00\x05abc",            # bad magic, bad kind, truncated stored file
+        b"ZP10\x00" + b"\xff" * 10 + b"\x01", b"ZP10\x01\x05\xff\xff\xff\xff\x7f")     # varint >= 2^64, B > 2^31
+for bad in bads:
     try: z.decompress(bad); raise SystemExit("accepted a bad file")
-    except AssertionError: pass
-print("ok,", n + 6, "checks")
+    except (AssertionError, ValueError): pass
+print("ok,", n + 4 + len(bads), "checks")
