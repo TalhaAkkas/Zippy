@@ -1,0 +1,48 @@
+/root/data/pc/world_leaders	n=46968181	grammar	rules=209052	seq=98264	zippy_file=643643	ra_mem=2926248	ns_per_query=1529	build_s=22.3	packed_est=1699813
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=4096	size=12280605	ns_per_query=6317	comp_s=16.1
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=65536	size=8400678	ns_per_query=44810	comp_s=19.0
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=1048576	size=4178795	ns_per_query=367387	comp_s=11.2
+/root/data/pc/world_leaders	n=46968181	zstd-19+dict B=4096	size=6433165	ns_per_query=3321	comp_s=13.5
+/root/data/pc/world_leaders	n=46968181	zstd-19+dict B=65536	size=6163362	ns_per_query=46248	comp_s=11.9
+/root/data/pc/einstein.de.txt	n=92758441	grammar	rules=49930	seq=12620	zippy_file=117517	ra_mem=652800	ns_per_query=849	build_s=48.8	packed_est=339277
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=4096	size=46213048	ns_per_query=8329	comp_s=12.3
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=65536	size=27356911	ns_per_query=52170	comp_s=16.7
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=1048576	size=1886929	ns_per_query=101099	comp_s=2.1
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19+dict B=4096	size=5721393	ns_per_query=1787	comp_s=22.6
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19+dict B=65536	size=5229863	ns_per_query=20231	comp_s=17.8
+/root/data/pc100/kernel_100M	n=100000000	grammar	rules=878392	seq=58707	zippy_file=2094719	ra_mem=10790212	ns_per_query=3217	build_s=64.3	packed_est=6853681
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=4096	size=37383200	ns_per_query=7470	comp_s=19.3
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=65536	size=26707678	ns_per_query=65007	comp_s=28.2
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=1048576	size=21822933	ns_per_query=864326	comp_s=31.5
+/root/data/pc100/kernel_100M	n=100000000	zstd-19+dict B=4096	size=26890276	ns_per_query=8858	comp_s=31.4
+/root/data/pc100/kernel_100M	n=100000000	zstd-19+dict B=65536	size=23171596	ns_per_query=79748	comp_s=20.2
+/root/data/pc100/influenza_100M	n=100000000	grammar	rules=464434	seq=606622	zippy_file=2376886	ra_mem=8151352	ns_per_query=1873	build_s=51.7	packed_est=4554333
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=4096	size=23726207	ns_per_query=5316	comp_s=26.5
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=65536	size=7852810	ns_per_query=26176	comp_s=39.2
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=1048576	size=2726609	ns_per_query=253757	comp_s=28.6
+/root/data/pc100/influenza_100M	n=100000000	zstd-19+dict B=4096	size=6633608	ns_per_query=4229	comp_s=42.0
+/root/data/pc100/influenza_100M	n=100000000	zstd-19+dict B=65536	size=3406613	ns_per_query=30775	comp_s=28.3
+/root/data/pc100/cere_100M	n=100000000	grammar	rules=1776936	seq=316454	zippy_file=4538897	ra_mem=22668168	ns_per_query=3601	build_s=69.1	packed_est=13540810
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=4096	size=24374772	ns_per_query=5954	comp_s=22.2
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=65536	size=24390098	ns_per_query=39944	comp_s=37.8
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=1048576	size=23607333	ns_per_query=607602	comp_s=51.2
+/root/data/pc100/cere_100M	n=100000000	zstd-19+dict B=4096	size=25293286	ns_per_query=5420	comp_s=37.9
+/root/data/pc100/cere_100M	n=100000000	zstd-19+dict B=65536	size=24254374	ns_per_query=88079	comp_s=30.0
+/root/data/src/zstd_6versions.tar	n=47667200	grammar	rules=1119674	seq=54266	zippy_file=2557064	ra_mem=13666720	ns_per_query=2875	build_s=36.5	packed_est=8688442
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=4096	size=17235436	ns_per_query=7205	comp_s=10.8
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=65536	size=12684789	ns_per_query=51289	comp_s=14.6
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=1048576	size=10514267	ns_per_query=657742	comp_s=12.2
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19+dict B=4096	size=13177524	ns_per_query=5191	comp_s=12.8
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19+dict B=65536	size=11460645	ns_per_query=59349	comp_s=8.9
+/root/data/json/npm_typescript.json	n=16055197	grammar	rules=133418	seq=1012528	zippy_file=1995839	ra_mem=5904264	ns_per_query=988	build_s=10.2	packed_est=3236906
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=4096	size=7212806	ns_per_query=6803	comp_s=2.6
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=65536	size=2281085	ns_per_query=22520	comp_s=2.7
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=1048576	size=1896581	ns_per_query=260283	comp_s=2.2
+/root/data/json/npm_typescript.json	n=16055197	zstd-19+dict B=4096	size=2621540	ns_per_query=3571	comp_s=3.4
+/root/data/json/npm_typescript.json	n=16055197	zstd-19+dict B=65536	size=2012883	ns_per_query=20058	comp_s=2.0
+/root/data/logs/loghub_all16.log	n=4458875	grammar	rules=60305	seq=184368	zippy_file=432006	ra_mem=1507228	ns_per_query=914	build_s=2.3	packed_est=736761
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=4096	size=812329	ns_per_query=5365	comp_s=1.6
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=65536	size=414989	ns_per_query=35472	comp_s=2.5
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=1048576	size=343019	ns_per_query=442330	comp_s=2.0
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19+dict B=4096	size=605157	ns_per_query=3883	comp_s=1.5
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19+dict B=65536	size=438959	ns_per_query=33738	comp_s=1.2

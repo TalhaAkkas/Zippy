@@ -1,0 +1,18 @@
+#gitgit_events.log n=54111714 records_days=6357
+gitgit_events.log	Zippy v1.0 (grammar, no index)	size=10932297	index=0	avg_ms=0.745	probes=29.0	load_ms=1486.6	ram=64902120	bad=0
+gitgit_events.log	zstd -19 blocks 64K	size=16792399	index=6608	avg_ms=0.889	avg_decoded_kb=697	bad=0
+gitgit_events.log	zstd -19 blocks 1024K	size=13206986	index=416	avg_ms=6.438	avg_decoded_kb=6967	bad=0
+gitgit_events.log	gzip -9 blocks 64K	size=17871804	index=6608	avg_ms=2.839	avg_decoded_kb=697	bad=0
+gitgit_events.log	xz -9e blocks 1024K	size=12870280	index=416	avg_ms=98.148	avg_decoded_kb=6967	bad=0
+gitgit_events.log	zstd -19 single stream	size=11495492	index=0	avg_ms=69.744	avg_decoded_kb=20636	bad=0
+gitgit_events.log	xz -9e single stream	size=10910436	index=0	avg_ms=767.804	avg_decoded_kb=52843	bad=0
+gitgit_events.log	gzip -9 single stream	size=16975319	index=0	avg_ms=249.587	avg_decoded_kb=52843	bad=0
+#zstd_events_p.log n=72342615 records_days=2248
+zstd_events_p.log	Zippy v1.0 (grammar, no index)	size=6537008	index=0	avg_ms=19.407	probes=56.5	load_ms=1030.3	ram=39765912	bad=0
+zstd_events_p.log	zstd -19 blocks 64K	size=13860912	index=8832	avg_ms=1.621	avg_decoded_kb=1258	bad=0
+zstd_events_p.log	zstd -19 blocks 1024K	size=9530458	index=552	avg_ms=5.273	avg_decoded_kb=7270	bad=0
+zstd_events_p.log	gzip -9 blocks 64K	size=15028947	index=8832	avg_ms=3.473	avg_decoded_kb=1258	bad=0
+zstd_events_p.log	xz -9e blocks 1024K	size=9070028	index=552	avg_ms=67.465	avg_decoded_kb=7270	bad=0
+zstd_events_p.log	zstd -19 single stream	size=6141894	index=0	avg_ms=106.027	avg_decoded_kb=44913	bad=0
+zstd_events_p.log	xz -9e single stream	size=5037572	index=0	avg_ms=446.048	avg_decoded_kb=70647	bad=0
+zstd_events_p.log	gzip -9 single stream	size=13893417	index=0	avg_ms=242.001	avg_decoded_kb=70647	bad=0

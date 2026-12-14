@@ -1,0 +1,60 @@
+dickens		2294473	1
+dickens	-C0	2383090	1
+dickens	-C0 -l0	2383090	1
+dickens	-C0 -l0 -d0	2383090	1
+dickens	-C0 -l0 -d0 -m0	2404407	1
+mozilla		15081936	1
+mozilla	-C0	15081936	1
+mozilla	-C0 -l0	15081936	1
+mozilla	-C0 -l0 -d0	15081936	1
+mozilla	-C0 -l0 -d0 -m0	16993786	1
+mr		2344579	1
+mr	-C0	2344579	1
+mr	-C0 -l0	2344579	1
+mr	-C0 -l0 -d0	2957640	1
+mr	-C0 -l0 -d0 -m0	2954569	1
+nci		1505045	1
+nci	-C0	1514917	1
+nci	-C0 -l0	1514917	1
+nci	-C0 -l0 -d0	1514917	1
+nci	-C0 -l0 -d0 -m0	1556793	1
+ooffice		2554658	1
+ooffice	-C0	2554658	1
+ooffice	-C0 -l0	2554658	1
+ooffice	-C0 -l0 -d0	2554658	1
+ooffice	-C0 -l0 -d0 -m0	2741298	1
+osdb		2558533	1
+osdb	-C0	2558533	1
+osdb	-C0 -l0	2558533	1
+osdb	-C0 -l0 -d0	2558533	1
+osdb	-C0 -l0 -d0 -m0	2556845	1
+reymont		1091263	1
+reymont	-C0	1134577	1
+reymont	-C0 -l0	1134577	1
+reymont	-C0 -l0 -d0	1134577	1
+reymont	-C0 -l0 -d0 -m0	1146453	1
+samba		3746867	1
+samba	-C0	3814538	1
+samba	-C0 -l0	3814538	1
+samba	-C0 -l0 -d0	3814538	1
+samba	-C0 -l0 -d0 -m0	4199457	1
+sao		4767443	1
+sao	-C0	4767443	1
+sao	-C0 -l0	4767443	1
+sao	-C0 -l0 -d0	4767443	1
+sao	-C0 -l0 -d0 -m0	4869084	1
+webster		6718345	1
+webster	-C0	7082829	1
+webster	-C0 -l0	7082829	1
+webster	-C0 -l0 -d0	7082829	1
+webster	-C0 -l0 -d0 -m0	7377197	1
+x-ray		3763114	1
+x-ray	-C0	3763114	1
+x-ray	-C0 -l0	3763114	1
+x-ray	-C0 -l0 -d0	5132661	1
+x-ray	-C0 -l0 -d0 -m0	5129066	1
+xml		394156	1
+xml	-C0	404383	1
+xml	-C0 -l0	404383	1
+xml	-C0 -l0 -d0	404383	1
+xml	-C0 -l0 -d0 -m0	411655	1

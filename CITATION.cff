@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Zippy: inline-defined Re-Pair grammar compression"
+version: "1.2.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - family-names: "Büyükakkaşlar"
+    given-names: "Muhammet Talha"
+    orcid: "https://orcid.org/0009-0002-2248-677X"
+    affiliation: "Istanbul Commerce University"

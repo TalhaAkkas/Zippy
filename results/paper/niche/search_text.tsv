@@ -1,0 +1,28 @@
+#einstein.de.txt	n=92758441	zippy=117512	zst=123122	xz=97952	gz=28796564	rules=49930	seq=12620	gram_ram=849360	load_s=0.0145	dec_zst=0.0761	dec_xz=0.1251	dec_gz=0.3738
+einstein.de.txt	Einstein	occ=457603	ok=1	zippy_count_ms=2.05	zippy_report_ms=117.74	zippy_tmp_mb=1.1	raw_ms=34.49	zstd_ms=68.99	xz_ms=120.05	gz_ms=436.32
+einstein.de.txt	RelativitÃ¤tstheorie	occ=0	ok=1	zippy_count_ms=2.02	zippy_report_ms=1.84	zippy_tmp_mb=2.3	raw_ms=15.85	zstd_ms=60.32	xz_ms=130.46	gz_ms=364.50
+einstein.de.txt	Nobelpreis fÃ¼r Physik	occ=0	ok=1	zippy_count_ms=1.99	zippy_report_ms=1.83	zippy_tmp_mb=2.5	raw_ms=17.18	zstd_ms=63.43	xz_ms=123.57	gz_ms=355.87
+einstein.de.txt	Princeton	occ=23608	ok=1	zippy_count_ms=1.54	zippy_report_ms=7.79	zippy_tmp_mb=1.2	raw_ms=24.75	zstd_ms=65.72	xz_ms=129.73	gz_ms=436.44
+#kernel	n=257961616	zippy=2552942	zst=11860175	xz=2074344	gz=69396104	rules=1057872	seq=69513	gram_ram=17204004	load_s=0.4823	dec_zst=0.2476	dec_xz=0.4032	dec_gz=0.9834
+kernel	spin_lock	occ=0	ok=1	zippy_count_ms=97.35	zippy_report_ms=95.40	zippy_tmp_mb=26.4	raw_ms=81.03	zstd_ms=261.53	xz_ms=430.96	gz_ms=1102.69
+kernel	EXPORT_SYMBOL(	occ=0	ok=1	zippy_count_ms=88.83	zippy_report_ms=91.47	zippy_tmp_mb=37.0	raw_ms=61.01	zstd_ms=256.60	xz_ms=421.52	gz_ms=1043.08
+kernel	0xdeadbeef	occ=200	ok=1	zippy_count_ms=83.49	zippy_report_ms=83.83	zippy_tmp_mb=28.6	raw_ms=68.83	zstd_ms=225.28	xz_ms=425.08	gz_ms=995.38
+kernel	Linus Torvalds	occ=6087	ok=1	zippy_count_ms=92.93	zippy_report_ms=99.39	zippy_tmp_mb=37.0	raw_ms=62.82	zstd_ms=247.42	xz_ms=407.08	gz_ms=1116.16
+#loghub_all16.log	n=4458875	zippy=432001	zst=333169	xz=303960	gz=449605	rules=60305	seq=184368	gram_ram=1702352	load_s=0.0314	dec_zst=0.0027	dec_xz=0.0256	dec_gz=0.0071
+loghub_all16.log	error	occ=2910	ok=1	zippy_count_ms=5.99	zippy_report_ms=6.35	zippy_tmp_mb=1.0	raw_ms=1.21	zstd_ms=2.61	xz_ms=24.28	gz_ms=8.01
+loghub_all16.log	Failed password	occ=520	ok=1	zippy_count_ms=6.14	zippy_report_ms=6.35	zippy_tmp_mb=2.2	raw_ms=0.65	zstd_ms=2.58	xz_ms=23.89	gz_ms=7.45
+loghub_all16.log	session opened	occ=143	ok=1	zippy_count_ms=7.85	zippy_report_ms=7.05	zippy_tmp_mb=2.1	raw_ms=0.63	zstd_ms=2.60	xz_ms=24.63	gz_ms=7.31
+loghub_all16.log	Connection reset by peer	occ=7	ok=1	zippy_count_ms=6.48	zippy_report_ms=7.17	zippy_tmp_mb=3.3	raw_ms=0.56	zstd_ms=2.76	xz_ms=28.26	gz_ms=8.36
+#git_log.txt	n=58370766	zippy=11233218	zst=11896008	xz=11298144	gz=17727565	rules=909324	seq=4337984	gram_ram=31901120	load_s=1.9529	dec_zst=0.1091	dec_xz=0.8040	dec_gz=0.2447
+git_log.txt	Signed-off-by: Junio	occ=54785	ok=1	zippy_count_ms=394.90	zippy_report_ms=341.56	zippy_tmp_mb=42.7	raw_ms=12.96	zstd_ms=105.58	xz_ms=636.63	gz_ms=256.41
+git_log.txt	regression	occ=1304	ok=1	zippy_count_ms=477.07	zippy_report_ms=559.32	zippy_tmp_mb=24.6	raw_ms=19.01	zstd_ms=163.56	xz_ms=791.31	gz_ms=276.16
+git_log.txt	Author: Linus Torvalds	occ=1119	ok=1	zippy_count_ms=308.84	zippy_report_ms=354.68	zippy_tmp_mb=46.4	raw_ms=11.67	zstd_ms=120.11	xz_ms=689.02	gz_ms=259.54
+git_log.txt	segfault	occ=991	ok=1	zippy_count_ms=365.59	zippy_report_ms=346.93	zippy_tmp_mb=20.9	raw_ms=16.45	zstd_ms=109.12	xz_ms=837.18	gz_ms=246.84
+#zstd_gitlog_full.txt	n=72707988	zippy=6598345	zst=6232135	xz=5200092	gz=13958266	rules=1049495	seq=1938615	gram_ram=24546380	load_s=0.9989	dec_zst=0.0938	dec_xz=0.3880	dec_gz=0.2258
+zstd_gitlog_full.txt	ZSTD_compress	occ=23576	ok=1	zippy_count_ms=165.36	zippy_report_ms=175.17	zippy_tmp_mb=34.6	raw_ms=21.69	zstd_ms=76.83	xz_ms=345.45	gz_ms=219.94
+zstd_gitlog_full.txt	Yann Collet	occ=8493	ok=1	zippy_count_ms=172.89	zippy_report_ms=173.47	zippy_tmp_mb=30.4	raw_ms=17.18	zstd_ms=77.83	xz_ms=383.66	gz_ms=218.78
+zstd_gitlog_full.txt	fuzz	occ=10176	ok=1	zippy_count_ms=129.89	zippy_report_ms=140.41	zippy_tmp_mb=15.7	raw_ms=40.44	zstd_ms=95.16	xz_ms=416.90	gz_ms=265.65
+zstd_gitlog_full.txt	memcpy(	occ=4050	ok=1	zippy_count_ms=153.40	zippy_report_ms=160.70	zippy_tmp_mb=22.0	raw_ms=24.59	zstd_ms=94.64	xz_ms=353.50	gz_ms=255.08
+einstein.de.txt	Relativitätstheorie	occ=49968	ok=1	zippy_count_ms=2.30	zippy_report_ms=16.52	zippy_tmp_mb=2.2	raw_ms=20.13	zstd_ms=56.43	xz_ms=115.89	gz_ms=390.90
+einstein.de.txt	Nobelpreis für Physik	occ=4171	ok=1	zippy_count_ms=3.14	zippy_report_ms=5.57	zippy_tmp_mb=2.4	raw_ms=21.45	zstd_ms=67.21	xz_ms=135.18	gz_ms=421.84
+einstein.de.txt	Albert Einstein	occ=177498	ok=1	zippy_count_ms=2.54	zippy_report_ms=52.42	zippy_tmp_mb=1.8	raw_ms=29.10	zstd_ms=64.85	xz_ms=125.46	gz_ms=410.12

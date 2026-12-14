@@ -1,0 +1,10 @@
+#gitgit_events.log n=54111714 records_days=6357
+gitgit_events.log	Zippy v1.0 (grammar, no index)	size=10932297	index=0	avg_ms=0.642	probes=29.0	load_ms=1712.5	ram=64902120	bad=0
+gitgit_events.log	zstd -19 blocks 64K	size=16792399	index=6608	avg_ms=0.693	avg_decoded_kb=697	bad=0
+gitgit_events.log	zstd -19 blocks 1024K	size=13206986	index=416	avg_ms=5.864	avg_decoded_kb=6967	bad=0
+gitgit_events.log	gzip -9 blocks 64K	size=17871804	index=6608	avg_ms=2.753	avg_decoded_kb=697	bad=0
+#zstd_events_p.log n=72342615 records_days=2248
+zstd_events_p.log	Zippy v1.0 (grammar, no index)	size=6537008	index=0	avg_ms=19.388	probes=56.5	load_ms=1002.9	ram=39765912	bad=0
+zstd_events_p.log	zstd -19 blocks 64K	size=13860912	index=8832	avg_ms=1.018	avg_decoded_kb=1258	bad=0
+zstd_events_p.log	zstd -19 blocks 1024K	size=9530458	index=552	avg_ms=5.123	avg_decoded_kb=7270	bad=0
+zstd_events_p.log	gzip -9 blocks 64K	size=15028947	index=8832	avg_ms=3.237	avg_decoded_kb=1258	bad=0

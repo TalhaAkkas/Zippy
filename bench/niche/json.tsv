@@ -1,0 +1,55 @@
+file	size	tool	bytes	c_s	c_kb	d_s	d_kb	ok
+npm__types_node.json	11240756	Zippy v1.0	1361467	8.18	412396	0.14	18112	True
+npm__types_node.json	11240756	Zippy v1.2	1307958	48.5	441624	1.44	112284	True
+npm__types_node.json	11240756	gzip -9	1437695	0.17	2088	0.04	1960	True
+npm__types_node.json	11240756	zstd -3	1346138	0.04	16396	0.01	6664	True
+npm__types_node.json	11240756	zstd -19	1298229	1.84	98328	0.01	12036	True
+npm__types_node.json	11240756	zstd -22 --long	1287499	3.48	279760	0.01	15364	True
+npm__types_node.json	11240756	brotli -q11 -w24	1217122	6.98	132892	0.02	13932	True
+npm__types_node.json	11240756	xz -9e	1271144	2.71	167204	0.1	13096	True
+npm__types_node.json	11240756	bzip2 -9	1347860	1.48	7860	0.43	4916	True
+npm_express.json	823570	Zippy v1.0	108826	1.61	50696	0.01	4588	True
+npm_express.json	823570	Zippy v1.2	102449	2.52	75972	0.14	40100	True
+npm_express.json	823570	gzip -9	105294	0.02	1960	0.0	1908	True
+npm_express.json	823570	zstd -3	104635	0.0	5168	0.0	3464	True
+npm_express.json	823570	zstd -19	95610	0.19	21324	0.0	3460	True
+npm_express.json	823570	zstd -22 --long	94522	0.84	21232	0.0	3480	True
+npm_express.json	823570	brotli -q11 -w24	87061	0.78	19764	0.0	3364	True
+npm_express.json	823570	xz -9e	90504	0.27	73636	0.01	2872	True
+npm_express.json	823570	bzip2 -9	104924	0.08	7348	0.02	4656	True
+npm_lodash.json	247678	Zippy v1.0	49652	0.4	26732	0.0	4120	True
+npm_lodash.json	247678	Zippy v1.2	46676	0.9	46800	0.09	31356	True
+npm_lodash.json	247678	gzip -9	47280	0.01	1960	0.0	1908	True
+npm_lodash.json	247678	zstd -3	48448	0.0	3632	0.0	2884	True
+npm_lodash.json	247678	zstd -19	44560	0.09	7860	0.0	2880	True
+npm_lodash.json	247678	zstd -22 --long	44331	0.28	7840	0.0	3008	True
+npm_lodash.json	247678	brotli -q11 -w24	40766	0.27	12940	0.0	2464	True
+npm_lodash.json	247678	xz -9e	42120	0.11	62496	0.0	2472	True
+npm_lodash.json	247678	bzip2 -9	48904	0.02	3380	0.0	2484	True
+npm_react.json	7209119	Zippy v1.0	1401740	7.88	322688	0.13	14668	True
+npm_react.json	7209119	Zippy v1.2	1336469	44.76	374536	1.59	110788	True
+npm_react.json	7209119	gzip -9	1408067	0.11	2088	0.03	1960	True
+npm_react.json	7209119	zstd -3	1378212	0.03	12828	0.01	5900	True
+npm_react.json	7209119	zstd -19	1336915	2.1	94512	0.01	10508	True
+npm_react.json	7209119	zstd -22 --long	1316366	7.04	144288	0.01	10660	True
+npm_react.json	7209119	brotli -q11 -w24	1248001	7.95	103092	0.02	10216	True
+npm_react.json	7209119	xz -9e	1287608	2.56	131752	0.1	9248	True
+npm_react.json	7209119	bzip2 -9	1352569	0.87	7860	0.32	5044	True
+npm_typescript.json	16055197	Zippy v1.0	1995834	12.37	566948	0.21	25544	True
+npm_typescript.json	16055197	Zippy v1.2	1906616	74.91	595580	2.07	151800	True
+npm_typescript.json	16055197	gzip -9	2056538	0.26	2212	0.05	1908	True
+npm_typescript.json	16055197	zstd -3	1948872	0.06	21296	0.01	5964	True
+npm_typescript.json	16055197	zstd -19	1871152	3.85	103528	0.01	12004	True
+npm_typescript.json	16055197	zstd -22 --long	1849467	9.36	284964	0.01	19212	True
+npm_typescript.json	16055197	brotli -q11 -w24	1763830	14.38	176380	0.03	18692	True
+npm_typescript.json	16055197	xz -9e	1824500	6.41	209436	0.13	17828	True
+npm_typescript.json	16055197	bzip2 -9	1978924	1.8	7860	0.4	4916	True
+npm_webpack.json	5262737	Zippy v1.0	446171	4.17	180984	0.04	10136	True
+npm_webpack.json	5262737	Zippy v1.2	428040	19.24	264012	0.64	75248	True
+npm_webpack.json	5262737	gzip -9	467338	0.07	2088	0.02	1960	True
+npm_webpack.json	5262737	zstd -3	434910	0.02	10016	0.0	5632	True
+npm_webpack.json	5262737	zstd -19	408223	0.82	91788	0.01	8428	True
+npm_webpack.json	5262737	zstd -22 --long	404910	1.88	141324	0.0	8484	True
+npm_webpack.json	5262737	brotli -q11 -w24	381261	2.85	61864	0.01	7960	True
+npm_webpack.json	5262737	xz -9e	394224	1.12	114592	0.03	7224	True
+npm_webpack.json	5262737	bzip2 -9	461615	0.6	7860	0.14	4916	True

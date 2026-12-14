@@ -1,0 +1,40 @@
+/root/data/pc/world_leaders	n=46968181	grammar	rules=209052	seq=98264	zippy_file=643643	ra_mem=2926248	ns_per_query=1478	build_s=22.0
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=4096	size=12280605	ns_per_query=7446	comp_s=15.4
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=65536	size=8400678	ns_per_query=50110	comp_s=18.4
+/root/data/pc/world_leaders	n=46968181	zstd-19 B=1048576	size=4178795	ns_per_query=358040	comp_s=11.7
+/root/data/src/zstd_6versions.tar	n=47667200	grammar	rules=1119674	seq=54266	zippy_file=2557064	ra_mem=13666720	ns_per_query=2631	build_s=37.1
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=4096	size=17235436	ns_per_query=7215	comp_s=10.8
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=65536	size=12684789	ns_per_query=47737	comp_s=14.7
+/root/data/src/zstd_6versions.tar	n=47667200	zstd-19 B=1048576	size=10514267	ns_per_query=683813	comp_s=12.4
+/root/data/src/jq_gitlog_p.txt	n=18773749	grammar	rules=528733	seq=701192	zippy_file=2557995	ra_mem=9324868	ns_per_query=1783	build_s=17.3
+/root/data/src/jq_gitlog_p.txt	n=18773749	zstd-19 B=4096	size=5642525	ns_per_query=7678	comp_s=4.9
+/root/data/src/jq_gitlog_p.txt	n=18773749	zstd-19 B=65536	size=4106303	ns_per_query=45789	comp_s=6.4
+/root/data/src/jq_gitlog_p.txt	n=18773749	zstd-19 B=1048576	size=2997783	ns_per_query=815489	comp_s=5.8
+/root/data/logs/loghub_all16.log	n=4458875	grammar	rules=60305	seq=184368	zippy_file=432006	ra_mem=1507228	ns_per_query=975	build_s=2.8
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=4096	size=812329	ns_per_query=5506	comp_s=1.8
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=65536	size=414989	ns_per_query=33310	comp_s=2.4
+/root/data/logs/loghub_all16.log	n=4458875	zstd-19 B=1048576	size=343019	ns_per_query=420450	comp_s=1.9
+/root/data/json/npm_typescript.json	n=16055197	grammar	rules=133418	seq=1012528	zippy_file=1995839	ra_mem=5904264	ns_per_query=1068	build_s=10.5
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=4096	size=7212806	ns_per_query=7980	comp_s=2.7
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=65536	size=2281085	ns_per_query=22780	comp_s=3.3
+/root/data/json/npm_typescript.json	n=16055197	zstd-19 B=1048576	size=1896581	ns_per_query=254617	comp_s=2.4
+/root/data/pc/einstein.de.txt	n=92758441	grammar	rules=49930	seq=12620	zippy_file=117517	ra_mem=652800	ns_per_query=1371	build_s=50.7
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=4096	size=46213048	ns_per_query=10981	comp_s=15.0
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=65536	size=27356911	ns_per_query=57286	comp_s=20.1
+/root/data/pc/einstein.de.txt	n=92758441	zstd-19 B=1048576	size=1886929	ns_per_query=130162	comp_s=3.2
+/root/data/pc100/influenza_100M	n=100000000	grammar	rules=464434	seq=606622	zippy_file=2376886	ra_mem=8151352	ns_per_query=2046	build_s=62.9
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=4096	size=23726207	ns_per_query=5585	comp_s=27.1
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=65536	size=7852810	ns_per_query=27597	comp_s=41.7
+/root/data/pc100/influenza_100M	n=100000000	zstd-19 B=1048576	size=2726609	ns_per_query=271087	comp_s=29.2
+/root/data/pc100/kernel_100M	n=100000000	grammar	rules=878392	seq=58707	zippy_file=2094719	ra_mem=10790212	ns_per_query=2929	build_s=69.1
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=4096	size=37383200	ns_per_query=8119	comp_s=20.5
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=65536	size=26707678	ns_per_query=67516	comp_s=29.5
+/root/data/pc100/kernel_100M	n=100000000	zstd-19 B=1048576	size=21822933	ns_per_query=1044670	comp_s=32.8
+/root/data/pc100/cere_100M	n=100000000	grammar	rules=1776936	seq=316454	zippy_file=4538897	ra_mem=22668168	ns_per_query=3576	build_s=80.6
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=4096	size=24374772	ns_per_query=6071	comp_s=24.0
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=65536	size=24390098	ns_per_query=34892	comp_s=39.4
+/root/data/pc100/cere_100M	n=100000000	zstd-19 B=1048576	size=23607333	ns_per_query=627957	comp_s=54.2
+/root/data/pc/Escherichia_Coli	n=112689515	grammar	rules=2007320	seq=1601046	zippy_file=8061790	ra_mem=30892288	ns_per_query=3948	build_s=95.5
+/root/data/pc/Escherichia_Coli	n=112689515	zstd-19 B=4096	size=29686214	ns_per_query=5074	comp_s=28.2
+/root/data/pc/Escherichia_Coli	n=112689515	zstd-19 B=65536	size=28675123	ns_per_query=42019	comp_s=46.7
+/root/data/pc/Escherichia_Coli	n=112689515	zstd-19 B=1048576	size=28258818	ns_per_query=596480	comp_s=69.4

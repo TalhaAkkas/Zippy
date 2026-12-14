@@ -1,0 +1,10 @@
+file	size	tool	bytes	c_s	c_kb	d_s	d_kb	ok
+ecoli_single.txt	4638690	Zippy v1.0	1196323	6.5	230368	0.15	11340	True
+ecoli_single.txt	4638690	Zippy v1.2	1163852	31.44	275904	0.22	11636	True
+ecoli_single.txt	4638690	gzip -9	1299061	4.83	2216	0.03	1960	True
+ecoli_single.txt	4638690	zstd -3	1392190	0.03	10528	0.01	5828	True
+ecoli_single.txt	4638690	zstd -19	1148133	5.52	91804	0.01	8228	True
+ecoli_single.txt	4638690	zstd -22 --long	1148192	5.49	141572	0.0	8164	True
+ecoli_single.txt	4638690	brotli -q11 -w24	1137858	14.26	82488	0.02	7576	True
+ecoli_single.txt	4638690	xz -9e	1186180	6.14	43556	0.06	6596	True
+ecoli_single.txt	4638690	bzip2 -9	1251004	0.35	7948	0.3	5168	True

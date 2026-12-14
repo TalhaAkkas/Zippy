@@ -1,0 +1,64 @@
+file	size	tool	bytes	c_s	c_kb	d_s	d_kb	ok
+Android_2k.log	279076	Zippy v1.0	16992	0.41	23984	0.01	4088	True
+Android_2k.log	279076	Zippy v1.2	14584	0.61	28376	0.01	12436	True
+Android_2k.log	279076	gzip -9	24861	0.01	1832	0.0	1908	True
+Android_2k.log	279076	zstd -3	21668	0.01	3808	0.0	2756	True
+Android_2k.log	279076	zstd -19	16433	0.18	11928	0.0	2912	True
+Android_2k.log	279076	zstd -22 --long	16424	0.22	12096	0.0	2824	True
+Android_2k.log	279076	brotli -q11 -w24	15300	0.56	15540	0.0	2544	True
+Android_2k.log	279076	xz -9e	15384	0.13	23336	0.0	2336	True
+Android_2k.log	279076	bzip2 -9	16701	0.02	3748	0.01	2608	True
+Apache_2k.log	171239	Zippy v1.0	7983	0.2	24924	0.0	4020	True
+Apache_2k.log	171239	Zippy v1.2	6673	0.29	26844	0.01	6680	True
+Apache_2k.log	171239	gzip -9	9184	0.0	1832	0.0	1780	True
+Apache_2k.log	171239	zstd -3	10837	0.0	3340	0.0	2824	True
+Apache_2k.log	171239	zstd -19	7214	0.16	7680	0.0	2952	True
+Apache_2k.log	171239	zstd -22 --long	7224	0.2	7712	0.0	2868	True
+Apache_2k.log	171239	brotli -q11 -w24	6705	0.3	10588	0.0	2396	True
+Apache_2k.log	171239	xz -9e	6744	0.11	7336	0.0	2232	True
+Apache_2k.log	171239	bzip2 -9	7119	0.01	2864	0.0	2100	True
+HDFS_2k.log	287848	Zippy v1.0	44007	0.6	27960	0.0	4116	True
+HDFS_2k.log	287848	Zippy v1.2	41880	0.76	34432	0.02	8596	True
+HDFS_2k.log	287848	gzip -9	53759	0.01	1960	0.0	1904	True
+HDFS_2k.log	287848	zstd -3	54163	0.0	3844	0.0	2872	True
+HDFS_2k.log	287848	zstd -19	42846	0.11	12064	0.0	2928	True
+HDFS_2k.log	287848	zstd -22 --long	42843	0.12	12112	0.0	2980	True
+HDFS_2k.log	287848	brotli -q11 -w24	41027	0.43	16932	0.0	2636	True
+HDFS_2k.log	287848	xz -9e	42348	0.08	11428	0.0	2356	True
+HDFS_2k.log	287848	bzip2 -9	42132	0.03	3636	0.01	2612	True
+Mac_2k.log	319414	Zippy v1.0	38736	0.66	30396	0.0	4108	True
+Mac_2k.log	319414	Zippy v1.2	34440	0.97	36768	0.03	18576	True
+Mac_2k.log	319414	gzip -9	54685	0.0	1956	0.0	1908	True
+Mac_2k.log	319414	zstd -3	45256	0.0	4016	0.0	3040	True
+Mac_2k.log	319414	zstd -19	36300	0.2	12084	0.0	2912	True
+Mac_2k.log	319414	zstd -22 --long	36295	0.17	12100	0.0	2844	True
+Mac_2k.log	319414	brotli -q11 -w24	33286	0.48	15656	0.0	2588	True
+Mac_2k.log	319414	xz -9e	34156	0.15	38432	0.0	2360	True
+Mac_2k.log	319414	bzip2 -9	38111	0.02	3888	0.0	2740	True
+OpenStack_2k.log	595119	Zippy v1.0	42639	0.91	35996	0.01	4112	True
+OpenStack_2k.log	595119	Zippy v1.2	40658	1.11	41392	0.02	12048	True
+OpenStack_2k.log	595119	gzip -9	53085	0.01	1960	0.0	1908	True
+OpenStack_2k.log	595119	zstd -3	51348	0.0	4540	0.0	3240	True
+OpenStack_2k.log	595119	zstd -19	40724	0.27	20644	0.0	3232	True
+OpenStack_2k.log	595119	zstd -22 --long	40614	0.43	20900	0.0	3208	True
+OpenStack_2k.log	595119	brotli -q11 -w24	39121	1.0	19768	0.0	3088	True
+OpenStack_2k.log	595119	xz -9e	38656	0.35	22184	0.0	2600	True
+OpenStack_2k.log	595119	bzip2 -9	42697	0.05	5924	0.01	3764	True
+Thunderbird_2k.log	325192	Zippy v1.0	31343	0.44	26460	0.0	4096	True
+Thunderbird_2k.log	325192	Zippy v1.2	25260	0.66	30708	0.02	12312	True
+Thunderbird_2k.log	325192	gzip -9	34695	0.0	1960	0.0	1908	True
+Thunderbird_2k.log	325192	zstd -3	30881	0.0	4000	0.0	2896	True
+Thunderbird_2k.log	325192	zstd -19	23480	0.2	12060	0.0	2912	True
+Thunderbird_2k.log	325192	zstd -22 --long	23446	0.21	12108	0.0	2912	True
+Thunderbird_2k.log	325192	brotli -q11 -w24	20009	0.74	16156	0.0	2656	True
+Thunderbird_2k.log	325192	xz -9e	19672	0.17	22308	0.0	2360	True
+Thunderbird_2k.log	325192	bzip2 -9	27224	0.04	3892	0.0	2740	True
+loghub_all16.log	4458875	Zippy v1.0	432001	4.36	179664	0.04	9800	True
+loghub_all16.log	4458875	Zippy v1.2	374200	16.08	249828	0.16	49808	True
+loghub_all16.log	4458875	gzip -9	449590	0.12	2216	0.02	1960	True
+loghub_all16.log	4458875	zstd -3	452343	0.02	9144	0.0	5568	True
+loghub_all16.log	4458875	zstd -19	333172	2.14	90784	0.01	7176	True
+loghub_all16.log	4458875	zstd -22 --long	332807	2.55	140756	0.01	7292	True
+loghub_all16.log	4458875	brotli -q11 -w24	307613	7.96	61848	0.01	7164	True
+loghub_all16.log	4458875	xz -9e	303960	2.37	92964	0.03	6568	True
+loghub_all16.log	4458875	bzip2 -9	373227	0.36	7860	0.08	4916	True
