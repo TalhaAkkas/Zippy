@@ -8,7 +8,7 @@ chosen automatically for numeric data.
 This repository holds the reference implementations, format specifications, benchmark scripts and raw results
 for the paper:
 
-> M. T. Büyükakkaşlar, "Zippy: A Compact Re-Pair Grammar Format with Index-Free Random Access"
+> M. T. Büyükakkaşlar, "Zippy: A Compact Re-Pair Grammar Format with Index-Free Random Access,"
 > submitted to *IEEE Access*, 2026.
 
 ## Versions
@@ -70,7 +70,7 @@ gzip, zstd, brotli, xz, bzip2, p7zip.
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). Please cite the paper once it is published.
+Software DOI: [10.5281/zenodo.25191871](https://doi.org/10.5281/zenodo.25191871). See [CITATION.cff](CITATION.cff). Please cite the paper once it is published.
 
 ## License
 
