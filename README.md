@@ -8,7 +8,7 @@ chosen automatically for numeric data.
 This repository holds the reference implementations, format specifications, benchmark scripts and raw results
 for the paper:
 
-> M. T. Büyükakkaşlar, "Encoding Matters: Inline-Defined Re-Pair Grammars with a Single Adaptive Arithmetic Model,"
+> M. T. Büyükakkaşlar, "Zippy: A Compact Re-Pair Grammar Format with Index-Free Random Access"
 > submitted to *IEEE Access*, 2026.
 
 ## Versions
